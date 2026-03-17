@@ -1,0 +1,25 @@
+# LangChain ядро
+langchain>=1.2.0
+langchain-core>=1.2.0
+langchain-community>=0.4.0
+langgraph>=1.0.0
+langgraph-checkpoint>=4.0.0
+
+# Модели и интеграции
+langchain-openai>=1.1.0          # Для LM Studio / OpenRouter
+langchain-huggingface>=1.2.0     # Для Hugging Face моделей
+
+# Векторные БД и обработка документов
+langchain-chroma>=1.1.0
+chromadb>=1.5.0
+sentence-transformers>=5.0.0     # Для эмбеддингов (HuggingFaceEmbeddings)
+langchain-pymupdf4llm>=0.5.0     # Для загрузки PDF
+langchain-text-splitters>=1.1.0  # Для сплиттеров
+
+# Pydantic и утилиты
+pydantic>=2.12.0
+python-dotenv>=1.2.0
+
+# Асинхронность и сервер (если используете FastAPI)
+fastapi>=0.115.0
+uvicorn>=0.41.0
